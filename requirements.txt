@@ -1,0 +1,5 @@
+# No third-party dependencies.
+#
+# The chat connection is a raw IRC socket and all HTTP (Twitch Helix / token
+# validation) uses the Python standard library (socket, urllib, json).
+# Requires Python 3.10+.
